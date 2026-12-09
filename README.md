@@ -14,3 +14,6 @@ The arm was designed in SolidWorks and modeled for simulation using ROS 2, Gazeb
 ## Visuals
 
 For images and videos, go to [rithwiksrepository.com/projects/motus](https://www.rithwiksrepository.com/projects/motus)
+
+---
+<sub>*Note: These SolidWorks files were imported from the original design document (also in SolidWorks).*</sub>
